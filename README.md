@@ -9,6 +9,6 @@
 
 Ingeniero Civil Informático de la Universidad de Concepción, interesado en el desarrollo de software y la Inteligencia Artificial.
 
-He trabajado en proyectos que integran Machine Learning, visión computacional y modelos de lenguaje (LLMs), además de desarrollo Full-Stack. Me interesa especialmente construir soluciones que conecten estas tecnologías con problemas reales.
+He trabajado en proyectos que integran Machine Learning, visión computacional y modelos de lenguaje (LLMs), además de desarrollo Full-Stack.
 
 Tecnologías: Python · TypeScript · C++ · FastAPI · React · PyTorch · Scikit-learn · PostgreSQL · MongoDB · Docker.
