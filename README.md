@@ -1,14 +1,19 @@
+**Ingeniero Civil Informático · Universidad de Concepción · Chile**
 
-## Ingeniero civil informático | Universidad de Concepción
+Desarrollo de software, Machine Learning, Deep Learning y análisis de datos.
 
-<div align="center" style="background:#414a50; padding: 25px 0;">
-    <a href="https://www.linkedin.com/in/brendan-rubilar-vivanco-697b1123a" target="_blank" rel="noopener noreferrer">
-        <img src="https://raw.githubusercontent.com/Iwi4a/iwi4a/master/assets/linkedin.svg" alt="Connect on Linkedin">
-    </a>
-</div>
+<a href="https://www.linkedin.com/in/brendan-rubilar-vivanco-697b1123a" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Brendan%20Rubilar-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
-Ingeniero Civil Informático de la Universidad de Concepción, interesado en el desarrollo de software y la Inteligencia Artificial.
+### Tecnologías
 
-He trabajado en proyectos que integran Machine Learning, visión computacional y modelos de lenguaje (LLMs), además de desarrollo Full-Stack.
-
-Tecnologías: Python · TypeScript · C++ · FastAPI · React · PyTorch · Scikit-learn · PostgreSQL · MongoDB · Docker.
+| Área | Tecnologías |
+|---|---|
+| **Lenguajes** | Python · TypeScript · JavaScript · SQL · C++ · Java |
+| **Machine Learning** | PyTorch · scikit-learn · XGBoost · pandas · NumPy · SciPy |
+| **Visión por computador** | Ultralytics YOLO · OpenCV · OC-SORT (BoxMOT) |
+| **LLMs** | RAG · LangGraph · Sentence Transformers · Ollama · Gemini API |
+| **Backend** | FastAPI · SQLAlchemy · Pydantic · JWT |
+| **Frontend** | React · Vite · Leaflet · Bootstrap |
+| **Bases de datos** | PostgreSQL · PostGIS · MongoDB |
+| **DevOps** | Docker · Docker Compose · GitHub Actions · Git |
+| **Datos geoespaciales** | QGIS · GeoJSON · Tippecanoe · Tileserver GL |
